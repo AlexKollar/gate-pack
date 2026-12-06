@@ -1,0 +1,12 @@
+{
+  "format": "navi-rag/1",
+  "name": "Gate Pack",
+  "description": "A pack forged for the Studio gate.",
+  "version": "0.1.0",
+  "documents": [
+    "documents/alpha.md",
+    "documents/beta.md"
+  ],
+  "index": "index.json",
+  "generatedBy": "Apex \u2014 RAG Studio pack export"
+}
